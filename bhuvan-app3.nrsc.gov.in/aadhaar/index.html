@@ -1,0 +1,1369 @@
+<!DOCTYPE html>
+<html>
+
+<!-- Mirrored from bhuvan-app3.nrsc.gov.in/aadhaar/ by HTTrack Website Copier/3.x [XR&CO'2014], Mon, 09 Feb 2026 23:37:12 GMT -->
+<!-- Added by HTTrack --><meta http-equiv="content-type" content="text/html;charset=UTF-8" /><!-- /Added by HTTrack -->
+<head>    
+	<meta content="Department of Space, Indian Space Research Organisation (ISRO), National Remote Sensing Centre (NRSC), Indian Remote Sensing Satellites (IRS), Indian Earth Observation Visualisation, Resourcesat ,Cartosat, LISSIII, AWiFS, High Resolution Data, NRSC Data Centre (NDC), Free data, open data, data download, Spatial data, IRS, ISRO, NRSC, EO, data archive, bhuvan, NOEDA, NRSC Open EO Data Archive, Ortho, Elevation data, Thematic Services, Weather Services, Ocean Services, Collaboration, 2D, 3D, Pocket Bhuvan, Bhuvan, Visualisation, Geoportal, Map, Geospatial data, LISSIV, DEM, flood, hazard, drought, forest fire, India, Land Cover Map, Land Use Map, Remote Sensing Data, Digital Elevation Model, DEM, High Resolution Satellite Data, Geospatial Data Download, Free Maps, Flood Mapping India, Historical Flood Maps, Flood Inundation, Active Forest Fire, Flood Hazard Map, Flood Hazard Analysis, Free GIS Data, OGC web serivces, Open GIS Data, Free GIS Serivces India, Free GIS API, Archive data, crowd sourcing, add GIS data, online shapefile creation" name="keywords" />
+	<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />	
+	<title>ISRO's Geoportal | Gateway to Indian Earth Observation | Aadhaar Centers</title>  
+	
+	<link rel="stylesheet" href="https://bhuvan-app3.nrsc.gov.in/aadhaar/theme/default/style2.css" type="text/css"/>
+	<link rel="stylesheet" href="https://bhuvan-app3.nrsc.gov.in/aadhaar/css/jquery-ui.min.css" type="text/css"/>
+	 <link rel="stylesheet" href="https://bhuvan-app3.nrsc.gov.in/aadhaar/css/font-awesome.min.css">
+	<link rel="stylesheet" type="text/css" href="https://bhuvan-app3.nrsc.gov.in/aadhaar/css/component.css" />
+	<!--<link rel="stylesheet" href="css/font-awesome.min.css">-->
+   
+	<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+	<link rel="stylesheet" href="https://bhuvan-app3.nrsc.gov.in/aadhaar/css/bootstrap.min.css">
+	
+	<link rel="stylesheet" href="https://bhuvan-app3.nrsc.gov.in/aadhaar/css/chosen.min.css" type="text/css" />
+	
+	<script src="https://bhuvan-app3.nrsc.gov.in/aadhaar/lib/jquery-3.7.1.min.js"></script>
+	<script src="https://bhuvan-app3.nrsc.gov.in/aadhaar/lib/jquery-ui.min.js"></script>
+
+	<script src="https://bhuvan-app3.nrsc.gov.in/aadhaar/lib/bootstrap.min.js"></script>	 
+	<script src="https://bhuvan-app3.nrsc.gov.in/aadhaar/lib/chosen.jquery.js"></script> 
+
+<style>
+
+.ui-dialog {
+    z-index: 1000 !important;
+}
+
+#heiLtd {
+	max-height: 300px;
+	overflow-y: scroll;
+	overflow: auto;
+}
+
+.blink {
+  animation: blinker 0.8s step-start infinite;
+}
+
+@keyframes blinker {
+  50% {
+    opacity: 0;
+  }
+}
+
+
+sup {
+    top: -.5em;
+    position: relative;
+    font-size: 75%;
+    line-height: 0;
+    vertical-align: baseline;
+    font-family: roboto condensed;
+}
+
+.vacNameG {
+	text-align: center;
+}
+
+.vacRate {
+	font-size: 12px;
+    font-family: Roboto,sans-serif!important;
+    font-weight: 600;
+}
+
+.vCenterAdd {
+	font-size: 12px;
+}
+
+.vCenterAdd1 {
+	font-size: 12px;
+}
+
+.vCenterAdd2 {
+	font-size: 12px;
+	text-align: center;
+}
+
+.vCenterAdd1:hover {
+	text-decoration: underline;
+	cursor: pointer;
+}
+
+.vCenterName {
+	color: #dc5507;
+	font-weight: 600;
+}
+
+.vacFree {
+  background-color: green;
+  padding: 2px;
+  border-radius: 4px;
+  color: white;
+} 
+
+.vacPaid {
+  background-color: #0d76b3;
+  padding: 2px;
+  border-radius: 4px;
+  color: white;
+} 
+
+/* Style the tab */
+.tab {
+  overflow: hidden;
+  background-color: #0f82d4;
+  color: fff;
+  
+}
+
+/* Style the buttons inside the tab */
+.tab button {
+  background-color: #0f82d4	;
+  float: left;
+  border: none;
+  outline: none;
+  cursor: pointer;
+  padding: 5px 5px;
+  transition: 0.3s;
+  font-size: 15px;
+  color:#fff
+}
+
+/* Change background color of buttons on hover */
+.tab button:hover {
+  background-color: #0f82d4;
+}
+
+/* Create an active/current tablink class */
+.tab button.active {
+  /*background-color: #ccc;*/
+  background-color: #13a019;
+    color: white;
+}
+
+/* Style the tab content */
+.tabcontent {
+  display: none;
+  padding: 6px 12px;
+  
+  border-top: none;
+}
+
+
+/*.borderless>tbody>tr>td,
+.borderless>tbody>tr>th,.borderless>tfoot>tr>th,
+.borderless>tfoot>tr>td,.borderless>thead>tr>th,
+.borderless>thead>tr>td {
+	padding: 2px;
+	border-top: none;
+	padding-left: 10px;
+	
+}
+
+.borderless {
+	margin-bottom: 8px;
+}*/
+
+.crimson {
+	color: crimson;
+}
+
+.blue {
+	color: blue;
+}
+
+.sessionDetails {
+	border: 1px solid #ccc;
+}
+
+/*
+.listDetails {
+  border: 1px solid black;
+  background-color: #eee;
+  color: #444;
+  cursor: pointer;
+  padding: 5px;
+  width: 100%;
+  text-align: left;
+  outline: none;
+  font-size: 15px;
+  transition: 0.4s;
+  overflow-x: scroll;
+  overflow: auto;
+}*/
+
+.active, .accordion:hover {
+  background-color: #ccc;
+}
+#next7Days{
+	float:right;
+	padding:4px 6px
+}
+#pre7Days{
+	float:left;
+	padding:4px 6px
+}
+.panel {
+  /*padding: 0 18px;*/
+  background-color: white;
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.2s ease-out;
+}
+
+/* The Modal (background) */
+.modal {
+  display: none; /* Hidden by default */
+  position: fixed; /* Stay in place */
+  z-index: 99999999; /* Sit on top */
+  padding-top: 100px; /* Location of the box */
+  left: 0;
+  top: 0;
+  width: 100%; /* Full width */
+  height: 100%; /* Full height */
+  background-color: rgb(0,0,0); /* Fallback color */
+  background-color: rgba(0,0,0,0.4); /* Black w/ opacity */
+}
+
+
+/* Modal Content */
+.modal-content {
+  background-color: #fefefe;
+  margin: auto;
+  padding: 20px;
+  border: 1px solid #888;
+  width: 70%;
+  max-height:500px;
+  overflow-y:scroll;
+  overflow-x: scroll;
+ 
+}
+.modal-content::-webkit-scrollbar {
+    /*display: none;*/
+}
+/* The Close Button */
+.close {
+  color: #aaaaaa;
+  float: right;
+  font-size: 28px;
+  font-weight: bold;
+}
+
+.close:hover,
+.close:focus {
+  color: #000;
+  text-decoration: none;
+  cursor: pointer;
+}
+.button {
+  background-color: #4CAF50; /* Green */
+  border: none;
+  color: white;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 15px;
+  margin: 4px 2px;
+  cursor: pointer;
+  border-radius: 4px;
+}
+.modal-heading{
+  border: none;
+  color: black;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 28px;
+  margin: 4px 2px;
+  padding:8px;
+  cursor: pointer;
+}
+
+#closeButton {
+    position: absolute;
+    top: 0;
+    right: 0;
+}
+#statusfooter {
+	position: fixed;
+	width:100%;
+	bottom: 20px;
+	height: 20px;
+	clear: both;
+	z-index: 6000;
+}
+.olControlStatusBarWrapper
+{
+	position: fixed;
+	width:100%;
+	bottom: 5px;
+	height: 20px;
+	clear: both;
+	z-index: 6000;	
+}
+#footer {
+		position: fixed;
+		width:100%;
+		bottom: 0;
+		height: 20px;
+		clear: both;
+		z-index: 6000;
+	}
+.pinTable {
+  border-collapse: collapse;
+  border-spacing: 0;
+  width: 100%;
+  border: 1px solid #ddd;
+}
+
+.pinTable td{
+	width:10%;
+	text-align:center;
+	
+}
+.booked{
+	background-color: #d61607;
+    padding: 3px;
+	margin:3px;
+    color: #fff;
+    font-weight: 600;
+}
+.availVax{
+	display: inline-flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    align-content: center;
+    justify-content: center;
+    align-items: stretch;
+	padding:8px;
+	
+}
+.dose1{
+	padding:6px;
+	border:1px solid #ddd !important;
+	background-color: #fffbe5 ;
+	font-weight: 600;
+}
+.dose2 {
+	padding:6px;
+	border:1px solid #ddd !important;
+	background-color:#eafffe;
+	font-weight: 600;
+}
+.total{
+	padding: 8px;
+	background-color: #f59507;
+    color: #fff;
+    font-weight: 600;
+	text-align:center;
+	padding-top:16px;
+	}
+	.loader {
+		border: 16px solid #f3f3f3;
+		border-radius: 50%;
+		border-top: 16px solid #3498db;
+		width: 120px;
+		height: 120px;
+		animation: spin 2s linear infinite;
+		position: absolute;
+		top: 50%;
+		left: 50%;
+		margin-top: -60px;
+		margin-left: -60px;
+		z-index: 1000;
+		display: none;
+	}
+	@keyframes spin {
+		0% { transform: rotate(0deg); }
+		100% { transform: rotate(360deg); }
+	}
+
+	.ui-dialog .ui-dialog-titlebar-close {
+		background-image: url("https://bhuvan-app3.nrsc.gov.in/aadhaar/css/images/close.png");
+		z-index: 999999;
+		border: none;
+    	background-repeat: no-repeat;
+    }
+</style>
+ 
+<SCRIPT LANGUAGE="javascript"> var bhuvanusername="empty";</script>
+<script>
+$(function() {
+    $('.nav a').on('click', function(){ 
+        if($('.navbar-toggle').css('display') !='none'){
+			  $(".navbar-toggle").trigger( "click" );
+
+        }
+    });
+});
+</script>
+<SCRIPT LANGUAGE="javascript"> var bhuvanusername="empty"</script></head>
+<!--<body onLoad="init(),i2(),init2()">-->
+<body onLoad="init(),i2()">
+	<div id="main">
+	<div class='hidden-xs hidden-sm'>
+		<div id="banner">
+			<table width="100%" border="0" cellspacing="0" cellpadding="0"  height="60px">
+				<tr>
+						<td width="50px" height="60px" valign="top">
+
+					<img border=0  src="https://bhuvan-app3.nrsc.gov.in/aadhaar/img/logo_bhuvan.png" style='float:right; padding-left:5px; vertical-align:middle'>
+				</td>           
+					<td  height="50px" style="font-size:30px;color:#298A08;font-family:Calibri"><div id="head_title"><p align="center"><b><b>Bhuvan - Aadhaar Centers</b></p></div></td>
+					
+					<td width="315px" height="60px" valign="top">
+					
+						 <img border=0  src="https://bhuvan-app3.nrsc.gov.in/aadhaar/img/ashokalogo.png" style='float:right; padding-right:5px; vertical-align:middle;'> 
+						 <img border=0  src="https://bhuvan-app3.nrsc.gov.in/aadhaar/img/aadhaar_english_logo.svg" style='float:right; padding-right:5px; vertical-align:middle;'> 
+						<!--<img border=0  src="img/mohfw.jpg" style='float:right; padding-right:5px; vertical-align:middle;width:150px;height:80px'> -->
+					</td>               
+				</tr>
+			</table>
+			
+			<!--<div id="login" style="display:none">
+				
+				<div   id="logindiv" style="float:right; padding-top:30px; vertical-align:middle; color:#FFFFFF; font-family:Calibri, Helvetica, sans-serif; font-size:14px" > 
+					<b>
+						 <a href="#" title="Way to portal login" alt="login" Onclick="load_video('#LoginFrame','loading.php?q=login.php','Login','900','700');" style="font-family: Calibri; font-size: 14px; color: darkblue">Login</a> 
+											</b>
+				</div>
+				
+				<div id="loggedindiv" style="float:right; padding-top:30px; vertical-align:middle; font-family: Calibri; font-size: 14px; color: darkblue">
+					<b>
+					   &nbsp;&nbsp;Welcome User &nbsp;&nbsp;					</b>
+				</div> 
+				
+			</div> -->
+			
+			<div id="login" style="display:none">
+				
+				<div   id="logindiv" style="float:right; padding-top:30px; vertical-align:middle; color:#FFFFFF; font-family:Calibri, Helvetica, sans-serif; font-size:14px" > 
+
+				</div>
+				
+				<div id="loggedindiv" style="float:right; padding-top:30px; vertical-align:middle; font-family: Calibri; font-size: 14px; color: darkblue">
+
+				</div> 
+			</div>
+			
+			<div id="mldiv1" style="display:none;position:absolute;z-index:3000;right:195px;top:45px;width:80px;float:left; padding-top:4px; vertical-align:middle; font-family: Calibri; font-size: 11px; color: blue">
+				<b>En| &nbsp;<a href="javascript:s2d(1)">Hi</b></a> <!-- &nbsp;<a href="javascript:s2d(2)">Ta</a>|&nbsp;<a href="javascript:s2d(3)">Te</a> -->
+			</div>
+			
+		</div>	<!--END OF BANNER-->
+		<div id="bannerstrip">
+		<table	width='100%' >
+			<tr bgcolor="#6495ED">
+				<td width="400px" height="6px">	
+				
+				</td>
+				<td colspan="2">					
+								<table  cellpadding="0px" cellspacing="0px" border="0" >
+								<tr>
+									<td>
+										<b>
+										<ul id="toolsmenu">
+											<li style="font-family: Arial; font-size: 12px; color: white; cursor:pointer;bgcolor:#6495ED"> <b>Tools</b>
+												<ul>
+													<!--<li style='margin-top:3px;'><a href="#" title="Cilck to view active layers" style="cursor:pointer"  onClick='active(false)'>Active layers</a></li> -->
+													<!--<li style='margin-top:3px;'><a href="#" title="Cilck to activate Map Navigation" style="cursor:pointer"  onClick='se()'>Navigation Tools</a></li> -->
+													<!--<li ><a href="#" title="My Layers" style="cursor:pointer"  onClick='pop("#useradded_data",320,350,100,500);'>My Layers</a></li>
+													<!--<li style='margin-top:3px;'><a href="#" title="Add Point of Interest Data" style="cursor:pointer"  onClick='actvRemarks()'>Add Content</a></li> -->
+													<!--<li><a href="#" title="Shapefile,WMS Layer" style="cursor:pointer"  onClick="add()">Add Layer</a></li>
+													<li><a href="#" title="Online Shapefile Creation(Point,Polygon,Line)" onClick="services('usrtask/Draw/newdraw1.php',1)">Draw</a></li>
+													<li ><a href="#" title='Area Measurement' id="polygon"  onClick="toggleControl(this)">Measure Area</a></li>
+													<li><a href="#" title='Distance Measurement'id="line" onClick="toggleControl(this)">Measure Distance</a></li>	
+													
+													<!--<li><a href="#" title='Print the Active Layers' id="line" onClick='load_video("#printDialog","usrtask/Print/loadingprint.php","Print Map","350","300")'>Print</a></li> -->
+													<li><a href="#" title="Find directions from Source to Destination" onClick="loadnavigation('#navigationframe','https://bhuvan-app3.nrsc.gov.in/aadhaar/usrtask/Navigation_rwd/navigation.php','Get Directions', 500, 500)">Get Directions</a></li>
+													<li><a href="#" title="Search near by POI locations" onClick="loadproximity('#proximityframe','https://bhuvan-app3.nrsc.gov.in/aadhaar/usrtask/Proximity_rwd/proximity.php','Proximity Analayis', 500, 320)">Proximity</a>
+													<!--<<li><a href="#" title="Click to add Bhuvan WMS or External WMS Layers" onClick="loadwmsmgr('#wmslayerframe','usrtask/wms/wmsmanager.php','WMS Manager', 500, 500)">WMS Manager</a>
+													</li>
+													li><a href="#" title="Click to Print in PDF Format" onClick='active(true)' >Print</a>
+													</li> -->
+											 </ul></b></li>
+								</td><td>
+							&nbsp;|&nbsp;</td><td>
+										<a target='_blank' href="https://bhuvan.nrsc.gov.in/" 
+										title='Click to visit Bhuvan Home page' style="font-family: Arial; font-size: 12px; color: white"><b>Home</b></a>&nbsp;&nbsp;&nbsp;&nbsp;
+										</b></td>
+		<td  id ='tempd' style="display:none">
+									<a href='#' title="See All Available Datasets" onclick='temporaldisplay()'><img src='https://bhuvan-app3.nrsc.gov.in/aadhaar/img/clockon.png' width=20 height=20 id='Temporalimg' ></img></a> &nbsp;&nbsp;
+								</td></tr></table>
+					
+		</td>
+		</tr>
+		</table>
+		</div><!--END OF BANNER STRIP-->
+		</div><!--HIDING BANNER AND BANNER STRIP-->
+		<div id="mapdiv" style='height"1000px;'>
+		<!-- <div id="mapdiv" > -->
+		<div id="loader" class="loader"></div>
+
+			<table height="100%" width="100%">
+			<tr> 
+			<td  id="LeftAreaTD" height="90%" style="vertical-align:top; display:none;width:300px;border-right:#26599A 2px solid" align="center">					
+			<div id="activelayers" title='Active Layers' style='border:#456789 2px solid;width:300px'> </div>
+			<div id="useradded_data" style='border:#456789 2px solid;width:300px'>
+									
+			<p  style='padding:0px 3px;' >&nbsp;&nbsp;<b>User Added Layers</b></p>
+			<div id='usrdiv' style='height:500px;overflow:auto'>
+			<div id="poidiv" style="dispaly:none"></div>
+			<div id="mylayers"></div>
+			</div>
+			</div>
+			<!--add layer dialogue div-->
+			<div title='ADD Layer' id='addlayers'>
+			<span id='clrpicker' style='display:none;'>
+			<b>Select Color</b> &nbsp 
+			<input id='clr' class='color' title='color picker' style='cursor: pointer; background-image: none; background-color: rgb(102, 255, 0); color: rgb(0, 0, 0);' value='00ff00' size='6'>
+			</span>
+			<span id='layers'></span>
+			</div>
+			<!--end-->		
+			
+			</td>			
+			
+			<td height="100%" width="100%">
+				<div id="nav5" style='visibility:visible;display: block;'>
+				
+				
+				
+				
+				
+				
+				<div id='nav6' class='hidden-xl hidden-lg hidden-md' >
+          <div class="btn-group">
+            <button data-toggle="dropdown" class="btn btn-default dropdown-toggle"><i class="fa fa-database" aria-hidden="true"></i></button>
+            <ul class="dropdown-menu pull-right">
+			<li>
+			<a href='#' value='m'  onclick="map_hybrid(true,false,false,false)">Map</a>
+			</li>
+			<li>
+			<a href='#' value='s'  onclick="map_hybrid(false,true,false,false);transport(false);">Satellite</a>
+			</li>
+			<li>
+			<a href='#'  value='h' onclick="map_hybrid(false,true,true,false);transport(true);">Hybrid</a>
+			</li>
+            </ul>
+          </div>
+  </div>
+			
+				<div class='hidden-xs hidden-sm'>
+					<div id="radio">
+				
+			<table>
+							<tr>
+							
+								<td>
+									<!--   new code bhuvan hydrology-->  
+										<input type="radio"  id="radio1" name="radio1" value='m'  onclick="map_hybrid(true, false,false,false)"/>
+								<label for="radio1" id='south' onmouseover='shownew(1)' >Map</label>
+<!--   new code bhuvan hydrology-->  
+								</td>
+							<td>
+							   <input type="radio" id="radio2" name="radio1" value='s' onclick="map_hybrid(false, true, false, false);" />
+								<label for="radio2">Satellite</label>
+							</td>
+							<!--<td>
+								<input type="radio" id="radio3" name="radio1" checked="checked" value='h' onclick="map_hybrid(false, true, true, false)"/>
+								<label for="radio3">Hybrid</label>
+							</td>
+							<td>
+								<input type="radio" id="radio4" name="radio1" value='t' onclick="map_hybrid(false, false, false, true),setpanzoombar(5)"/>
+								<label for="radio4">Terrain</label>
+							</td>-->
+							
+								<td>
+							   <input type="checkbox" id="chkbox1"  title="Click here to get more..."/>
+							   <label  for="chkbox1" onclick="showNav()"><span id='more'>More</span></label>
+							</td>
+							</tr>
+						</table>
+					</div></div>
+					
+					<!--   new code bhuvan hydrology-->      
+<div class='hidden-xs hidden-sm'>					
+<div id="accordionnew" onclick="shownew(0)"  style="cursor:pointer;width:250px;height:100px;margin:5px;border:solid 1px #6495ED;background-color:white; display:none;visibility:hidden;position:absolute; top:2.5em; left:0.1em;">
+			
+		<br/>
+			<div >
+			<div style='float:left;'>&nbsp;&nbsp;</div>
+			<div id='baseadmin' style='float:left;cursor:pointer;border:solid 1px #000000;'  onclick='mapselection(1,0)'><img  style='align:left;vertical-align:middle' width="65" height="58" src="https://bhuvan-app3.nrsc.gov.in/aadhaar/img/admin.png" ><br/>&nbsp;Base Admin&nbsp;<br>
+            </div>
+            <div style='float:left;'>&nbsp;&nbsp;<br></div>
+			<div id='basehydro' style='float:left;cursor:pointer;border:0' onclick='mapselection(0,1)'><img style='vertical-align:middle' width="65" height="58" src="https://bhuvan-app3.nrsc.gov.in/aadhaar/img/hydri.png" ><br/>&nbsp;Base Hydrology&nbsp;
+            </div>
+			<img width="15px" height="15px" onclick="shownew(0)" src="https://bhuvan-app3.nrsc.gov.in/aadhaar/img/closetool.jpg">
+			</div>
+				</div>
+				<!-- end-->
+								<div id="accordion"  style="font-size: 14px;width:240px;height:200px; overflow-y:auto;visibility:hidden; position:absolute; top:2.75em; left:0.5em;background-color: rgb(238,238,238)">
+
+			<div>
+			<div style='margin:20px;overflow: auto;'>
+				
+				
+				
+				<input type='checkbox' id='chktrans' checked='checked' onclick='if(this.checked) transport(true); else transport(false)' name='railandroad' style='float:left'/><label for='chktrans' style='float:left'> Infrastructure (Rail & Road)</label><br><p style="text-align:justify; font-family: Arial; font-size: 10px; color: red"><b>Disclaimer:</b>This is version 1.0 data. Improvements are being done. NSRC/ISRO disowns responsibility for any inadvertent errors, beyond its limitations.</p>
+					
+		
+			<input type='checkbox'  onclick='if(this.checked) AddLayer("vector:city_hq","base_town",0); else parent.removelayer("base_town",false);' style='float:left'/><label for='chkbx5' style='float:left'> Settlement Locations</label><br>
+			
+			
+						
+			</div>
+			
+			</div>
+					</div> <!--accordian-->	</div><!--hidding according-->
+					
+				</div> <!--nav-->
+			
+
+			<div id='map'>		
+			
+			
+
+							<div class='hidden-xl hidden-lg hidden-md hidden-sm'>
+						<div id="nav3" style="visibility:visible;" >	
+<table width='100%'>
+					<td width='90%'>
+						
+						<div class="mobileDrop1"  id="lo"  onclick= "$('#pro').toggle();$('#cl1').css('display','none');$('#cl2').css('display','block'); $( '.mobileDrop1 span i').toggleClass('fa-caret-down  fa-caret-up');" style='display: none;width:100%;height:26px;background:#f4511e;'>
+								
+							<font size='2.5' color='white'>	&nbsp;&nbsp;&nbsp;&nbsp;<b>Direction</b>&nbsp;&nbsp;&nbsp;</font> <span><i class="fa fa-caret-up linkIcon fa-lg">				
+								</i></span></div></td><td width='10%' style=' background:#f4511e'><div id="cl2" style='display: none;' onclick="$('.mobileDrop1').css('display','none');$('#pro').css('display','none');$('#cl2').css('display','none');$('#cl1').css('display','none');  resetNav()"><i class="fa fa-times-circle " style="font-size:20px;padding-left:45%;padding-right:0px"  aria-hidden="true"></i></div></td>
+						<div id='pro' style='display:none;width: 100%; left: 0px; padding-left: 0px; display: none; background: white;'>    <div id="box">
+    </div>
+	</div></table>
+						</div>
+						</div>
+						<script type="text/javascript">
+						var config = {
+      '.chosen-select'           : {},
+      '.chosen-select-deselect'  : {allow_single_deselect:true},
+      '.chosen-select-no-single' : {disable_search_threshold:10},
+      '.chosen-select-no-results': {no_results_text:'Oops, nothing found!'},
+      '.chosen-select-width'     : {width:"60%"}
+	  
+    }
+    for (var selector in config) {
+      $(selector).chosen(config[selector]);
+    }
+$(document).ready(function(){
+
+    $("button").click(function(){
+	 var t19=window.innerWidth;
+	    
+if(t19<=767){
+        $("#box").load("https://bhuvan-app3.nrsc.gov.in/aadhaar/usrtask/Navigation_rwd/navigation.php");}
+
+    });
+});
+</script>
+
+ 
+						
+							<!--<button type="button"   id="lo"  class="btn btn-default btn-sm btn-round" onclick= "$('#pro').toggle();">
+						<i class="fa  fa-map-marker "   style="font-size:20px; " aria-hidden="true"></i></button>
+						
+						
+						onclick="loadnavigation('#navigationframe','usrtask/Navigation/navigation.php','Get Directions', 'auto', 'auto')"
+						-->
+							<!--<div class="input-group " style='width:100%'>
+                                <input type="text" class="  search-query form-control" placeholder="Select Category"name='long' id='Val12' />
+                            </div>
+							<div class="input-group" style='width:100%'>
+                                <input type="text" class="  search-query form-control" placeholder="Buffer in Kms "name='long' id='Val12' />
+                            </div>
+							
+							
+							<html>-->
+
+						
+						
+						
+						<!--------------------------------------------------------->
+													<div class='hidden-xl hidden-lg hidden-md hidden-sm'>
+						<div id="nav4" style="visibility:visible;" >	
+
+						<table width='100%'>
+					<td width='90%'>	<div class="mobileDrop2"  id="lo1"  onclick= "$('#pro1').toggle();	$('#cl2').css('display','none');$('#cl1').css('display','block');$('.mobileDrop2 span i' ).toggleClass('fa-caret-down  fa-caret-up');" style='display: none;width:100%;height:26px;background:#f4511e;'>
+								
+							<font size='2.5' color='white'><b>Proximity</b></font> <span><i class="fa fa-caret-up linkIcon fa-lg">				
+								</i></span> </div></td><td width='10%' style=' background:#f4511e'><div id="cl1" style='display: none;' onclick="$('.mobileDrop2').css('display','none');$('#pro1').css('display','none');$('#cl1').css('display','none');resetProximity(); click_p.deactivate()"><i class="fa fa-times-circle " style="font-size:20px;padding-left:45%;padding-right:0px" aria-hidden="true"></i></div></td>
+								
+
+						<div id='pro1' style='display:none;width: 100%; padding-left: 0px; display: none; background: white;'>
+
+    <div id="box1">
+    </div></div></table>
+						<script type="text/javascript">
+$(document).ready(function(){
+    $("button").click(function(){
+
+	 var t15=window.innerWidth;
+
+if(t15<=767){
+       $("#box1").load("https://bhuvan-app3.nrsc.gov.in/aadhaar/usrtask/Proximity_rwd/proximity.php");}
+    });
+});
+</script>
+						</div>
+						
+						</div>
+<!------------------------------------------>
+
+
+
+						<div class='hidden-xl hidden-lg hidden-md hidden-sm'>
+											<div id="nav1" style="visibility:visible; background-color: #FFFFFF;">
+
+
+								<div class="mobileDrop"  style='display: none;width:100%;height:26px;background:#4CAF50;'>
+								
+							<font size='2.5' color='white'>&nbsp;&nbsp;&nbsp;&nbsp;<b>Aadhaar Center Details</b>&nbsp;&nbsp;&nbsp;</font> <span><i class="fa fa-caret-up linkIcon fa-lg">				
+								</i></span> </div>
+								<div id="closeButton" style='display: none;' onclick="$('.mobileDrop').css('display','none');$('#photodiv1').css('display','none');$('#closeButton').css('display','none');"><i class="fa fa-times-circle fa-inverse" style="font-size:20px;padding-left:10%;padding-right:0px" aria-hidden="true"></i></div>
+
+<ul id='photodiv1' class="footerNav" style='text-align:center;'></ul>
+
+    
+
+<script>
+// footer specifics
+$( ".footerNav" ).hide();
+// toggle on click
+$( ".mobileDrop" ).click(function() {
+$('#closeButton').css('display','block');
+ /* this.style.backgroundColor = this.style.backgroundColor == '#4CAF50' ? '#f4511e' : '#4CAF50';  *//* '#4285F4' ? '#ffffff' :'#4285F4'; */
+    $( ".footerNav" ).slideToggle( 200, function()  {
+/* 	$(".mobileDrop").css('background-color', 'white'); */
+        $( ".mobileDrop span i" ).toggleClass('fa-caret-down  fa-caret-up');
+    });
+});
+</script>
+
+			</div> 
+</div>
+
+			
+
+			<div class='hidden-md hidden-lg hidden-xl'>
+<nav class="navbar navbar-default navbar-fixed-top">
+      <div class="container">
+	 
+
+	
+       <div class="navbar-header">
+
+	<a href="#" class="pull-left"><img border=0  src="https://bhuvan-app3.nrsc.gov.in/aadhaar/bhuvan_logo.jpg" style='padding-top:8px; '></a>	
+<a class="navbar-brand" href="#"><div id="head_title2"> <b>Aadhaar Centers </b></div></a>
+
+          <!-- <button type="button" id = "toggler"class="navbar-toggle collapsed" data-toggle="collapse" data-target="#navbar" aria-expanded="false"  onclick="$('#nav6').toggle(); /* $('#nav2').toggle();$('#nav1').toggle(); */$('#nav3').toggle(); $('#nav4').toggle();/* $('.mobileDrop').css('display','none'); */ "  aria-controls="navbar"> -->
+		  <button type="button" id = "toggler"class="navbar-toggle collapsed" data-toggle="collapse" data-target="#navbar" 
+		  aria-expanded="false"  onclick="$('#nav6').toggle();$('#navbar').toggle(); /* $('#nav2').toggle();$('#nav1').toggle(); */
+		  $('#nav3').toggle(); $('#nav4').toggle();/* $('.mobileDrop').css('display','none'); */ "  aria-controls="navbar">
+  
+		  <span class="sr-only">Toggle navigation</span>
+            <span class="icon-bar"></span>
+            <span class="icon-bar"></span>
+            <span class="icon-bar"></span>
+          </button>
+	</div>
+
+	</nav></div>
+ <div id="navbar" class="navbar-collapse collapse">
+          <ul class="nav navbar-nav">
+		  <li>
+			
+				<img id="hideshowimg" src="https://bhuvan-app3.nrsc.gov.in/aadhaar/img/maximize.png" style='display:none'onClick="hideshowmap()" />
+				
+					<div class="side">
+					<nav class="dr-menu" id="dr-menu">
+	
+		<div class ='hidden-xs '>	<div class="dr-trigger"><span class="dr-icon dr-icon-menu"></span><a class="dr-label"></a>		
+		</div>
+</div>
+				
+						<!--<div class="dr-trigger"><span class="dr-icon dr-icon-menu"></span><a class="dr-label"></a></div>-->
+					<ul style="font-family:Lucida Grande,Verdana,Geneva,Lucida,Arial,Helvetica,sans-serif; font-size: 0.8em;/* background:#ebf1f5; */">
+						<div class='lp1' class='lp1'>
+<style>
+a:hover {text-decoration: none;}a:hover { color: none;} 
+}
+</style>
+
+<li  data-toggle="collapse" data-target=".nav-collapse" >
+<div id="field_viewer">
+
+<p id="t821" class="heading"> <img id='expandt821' src='https://bhuvan-app3.nrsc.gov.in/aadhaar/usrtask/app_specific/img/sliderInc.png'  style='margin-top:8px' valign="center" align='left'>&nbsp;<b> Centers Nearby</b></p>
+<div id="t821_content" class="content" style=' background: -webkit-linear-gradient(180deg, #D8D8D8, #E6E6E6);background: -o-linear-gradient(180deg, #D8D8D8, #E6E6E6); background: linear-gradient(180deg, #D8D8D8, #E6E6E6);color: #00000; '>
+<button type="button" id="locate" value="Search Aaadhar Centers near me!" onclick="locateclick();center_find_geom();" class="btn  btn-success">Search Aadhaar Centers near me!</button><!--					<p><input type="button" id="locate" style='height: auto; width:auto;' value="Search Post offices near me!" onclick="locateclick();" style="cursor:pointer" /></p>-->
+							<p >
+							  <div id="custom-search-input">
+                            <div class="input-group ">
+                                <input type="text" class="  search-query form-control" autocomplete='off' placeholder="Enter City or Location (ex:chennai or Birla temple)" name='long' id='Val' onkeyup="showResult(this.value);" onClick="remove1(this.id);document.getElementById('searchpincodediv').style.display='none';"/>
+                                <span class="input-group-btn" onClick="Go();center_find_geom();redrawLayers()" >
+                                   <button class="btn btn-info" type="button">
+                                        <span  class=" fa fa-search"></span>
+                                    </button>
+                                </span>
+                            </div>
+							<div id="buffer_dist" style="display:none">
+							<br/><b>Within &nbsp;&nbsp; </b>	 <input type="number" size="2" maxlength="2" placeholder="1"  style='height: 30px; width:30px;padding-top:2px;' name='searchpin'  value="1" id="bs"/>Kms.
+							
+							</div>
+                        </div>
+						<div id='centertype' style="display:none">
+						<b>Center Category:</b>&nbsp;&nbsp;<br/>
+							<input type="checkbox" onchange="changeCat(this.id);" name="cat0" id="cat0" value="cat0" checked>&nbsp;&nbsp;Show All</input><br />
+							<input type="checkbox" onchange="changeCat(this.id);" name="cat1" id="cat1" value="cat1">&nbsp;&nbsp;Mobile and Email Update</input><br />
+							<input type="checkbox" onchange="changeCat(this.id);" name="cat2" id="cat2" value="cat2">&nbsp;&nbsp;Update(Name, DOB, Gender)</input><br />
+							<input type="checkbox" onchange="changeCat(this.id);" name="cat3" id="cat3" value="cat3">&nbsp;&nbsp;Address Update</input><br />
+							<input type="checkbox" onchange="changeCat(this.id);" name="cat4" id="cat4" value="cat4">&nbsp;&nbsp;Biometric Update</input><br />
+							<input type="checkbox" onchange="changeCat(this.id);" name="cat5" id="cat5" value="cat5">&nbsp;&nbsp;Enrolment of Child less than 5 years</input><br />
+							<input type="checkbox" onchange="changeCat(this.id);" name="cat6" id="cat6" value="cat6">&nbsp;&nbsp;Enrolment of Child more than 5 years</input><br />
+							<input type="checkbox" onchange="changeCat(this.id);" name="cat7" id="cat7" value="cat7">&nbsp;&nbsp;Enrolment of Adult</input><br />
+						</div><br/>
+						<div id='getDetails' style="display:none"></div>
+						<br>
+						<div class="row" id="centers-nearby-print-buttons" style="display:none;">
+							<div class="col-3 col-md-3">
+								<button class="btn btn-success" onclick="pdfExcel('centerNearBy','pdf')" type="button">PDF</button>
+							</div>
+							<div class="col-4 col-md-4">
+								<button class="btn btn-success" onclick="pdfExcel('centerNearBy','excel')" type="button">EXCEL</button>
+							</div>
+						</div>
+						<table>
+							<tr><td><div id="present_location" value="" style="display:none" /></td></tr>
+	<tr><td><input type="hidden" id="present_location_hidden" value=""></td></tr></table>
+	<a href="#" style="text-decoration: none;"		 onMouseOver="this.style.color='#000000'" >
+	<div id="point_location" style="width:95px" style="display:none" ></div>
+	</a>
+				<a href="#" style="text-decoration: none;"		 onMouseOver="this.style.color='#000000'" >
+<div id="searchpincodediv" align="center"></div></a>
+</div>
+
+
+
+<p id="t822" class="heading"> <img id='expandt822' src='https://bhuvan-app3.nrsc.gov.in/aadhaar/usrtask/app_specific/img/sliderInc.png'  style='margin-top:8px' valign="center" align='left'>&nbsp;<b> Search by PIN Code</b></p>	
+<div class="content" style=' background: -webkit-linear-gradient(180deg, #D8D8D8, #E6E6E6);background: -o-linear-gradient(180deg, #D8D8D8, #E6E6E6); background: linear-gradient(180deg, #D8D8D8, #E6E6E6);color: #00000; '>
+
+ <div id="custom-search-input">
+                            <div class="input-group"  style='width:200px;'>
+                                <input type="text"  autocomplete="off" size="6" maxlength="6"  class="search-query form-control" placeholder="Pincode" name='searchpin' id='searchpin'/>
+                                <span class="input-group-btn" value="Go" onclick="pincode();remove_find_center()">
+                                   <button class="btn btn-info"  type="button">
+                                        <span   class=" fa fa-search"></span>
+                                    </button>
+                                </span>
+                            </div>
+                        </div>
+
+		<br>
+		<div class="row" id="pincode-print-buttons" style="display:none;">
+			<div class="col-3 col-md-3">
+				<button class="btn btn-success" onclick="pdfExcel('pincode','pdf')" type="button">PDF</button>
+			</div>
+			<div class="col-4 col-md-4">
+				<button class="btn btn-success" onclick="pdfExcel('pincode','excel')" type="button">EXCEL</button>
+			</div>
+		</div>
+		<a href="#" style="text-decoration: none;"		  onMouseOver="this.style.color='#000000'" >
+<div id="pincodediv"  align="center"></div></a>
+
+</div>
+
+
+<p id="t823" class="heading" > <img id='expandt823' style='margin-top:8px' valign="center" src='https://bhuvan-app3.nrsc.gov.in/aadhaar/usrtask/app_specific/img/sliderInc.png' align='left'> &nbsp;<b> State-wise Aadhaar Centers</b></p>	
+<div class="content" style=' background: -webkit-linear-gradient(180deg, #D8D8D8, #E6E6E6);background: -o-linear-gradient(180deg, #D8D8D8, #E6E6E6); background: linear-gradient(180deg, #D8D8D8, #E6E6E6);color: #00000; '>	
+<div  id="fieldinfo">
+<table>
+<tr><td><b>State</b>&nbsp;&nbsp;&nbsp;&nbsp; </td><td><select class='s10' id='statecode1'  class='chosen-select' data-placeholder='Choose ...' onChange='changeDist(this.value);	drawAoi_state(this.value,2);'><option value=''>Select State</option><option value='Andaman and Nicobar Islands'>Andaman And Nicobar Islands</option><option value='Andhra Pradesh'>Andhra Pradesh</option><option value='Arunachal Pradesh'>Arunachal Pradesh</option><option value='Assam'>Assam</option><option value='Bihar'>Bihar</option><option value='Chandigarh'>Chandigarh</option><option value='Chhattisgarh'>Chhattisgarh</option><option value='Dadra and Nagar Haveli and Daman and Diu'>Dadra And Nagar Haveli And Daman And Diu</option><option value='Delhi'>Delhi</option><option value='Goa'>Goa</option><option value='Gujarat'>Gujarat</option><option value='Haryana'>Haryana</option><option value='Himachal Pradesh'>Himachal Pradesh</option><option value='Jammu and Kashmir'>Jammu And Kashmir</option><option value='Jharkhand'>Jharkhand</option><option value='Karnataka'>Karnataka</option><option value='Kerala'>Kerala</option><option value='Ladakh'>Ladakh</option><option value='Lakshadweep'>Lakshadweep</option><option value='Madhya Pradesh'>Madhya Pradesh</option><option value='Maharashtra'>Maharashtra</option><option value='Manipur'>Manipur</option><option value='Meghalaya'>Meghalaya</option><option value='Mizoram'>Mizoram</option><option value='Nagaland'>Nagaland</option><option value='Odisha'>Odisha</option><option value='Puducherry'>Puducherry</option><option value='Punjab'>Punjab</option><option value='Rajasthan'>Rajasthan</option><option value='Sikkim'>Sikkim</option><option value='Tamil Nadu'>Tamil Nadu</option><option value='Telangana'>Telangana</option><option value='Tripura'>Tripura</option><option value='Uttarakhand'>Uttarakhand</option><option value='Uttar Pradesh'>Uttar Pradesh</option><option value='West Bengal'>West Bengal</option><option value=''></option></select></td></tr><tr><td><b>District </b> </td><td><div id='distdiv'><select  class='s10'  id='distcode' onChange='changeCity(this.value);drawAoi_state(100,2);'><option value=''>Select State First</option></select></div></td></tr><tr><td><b>Sub-District </b> </td><td><div id='blockdiv'><select  class='s10'  id='blockcode' onChange='drawAoi_state(100,2);kmlload_field();'><option value=''>Select District First</option></select></div></td></tr><tr><td><b>Center Type </b> </td><td><div id='catdiv'><select  class='s10'  id='catcode' onChange='kmlload_field();' style='width:100%;max-width:90%;'>
+	<option value=''>All</option><option value='CELC1,UCL,ECMP1,ECMP2'>Mobile and Email Update</option><option value='ECMP1,ECMP2'>Update(Name, DOB,Gender)</option><option value='UCL,ECMP1,ECMP2'>Address Update</option><option value='ECMP1,ECMP2'>Biometric Update</option><option value='CELC1,ECMP1,ECMP2,CELC2'>Enrolment of Child less than 5 years</option><option value='ECMP1,ECMP2'>Enrolment of Child more than 5 years</option><option value='ECMP2'>Enrolment of Adult</option></select></div></td></tr>		
+
+</table>
+<br>
+
+<div id="center_count" style="dispaly:none"></div>
+<br>
+
+<div class="row" >
+	<div class="col-3 col-md-3">
+		<button type="button" class="btn  btn-success" id="resetMap" onclick="remove_find_center();resetindia();">Reset</button>
+	</div>
+	<div id="state-wise-print-buttons" style="display:none;" class="col-6 col-md-6">
+		<div class="row" >
+			<div class="col-5 col-md-5">
+				<button class="btn btn-success" onclick="pdfExcel('byStateWise','pdf')" type="button">PDF</button>
+			</div>
+			<div class="col-6 col-md-6">
+				<button class="btn btn-success" onclick="pdfExcel('byStateWise','excel')" type="button">EXCEL</button>
+			</div>
+		</div>
+	</div>
+</div>
+<a href='#'><img src="https://bhuvan-app3.nrsc.gov.in/aadhaar/img/view.png" id='boundary_view' alt="click to view" style="display:none" onclick="if(this.src.match('https://bhuvan-app3.nrsc.gov.in/aadhaar/view.png')=='https://bhuvan-app3.nrsc.gov.in/aadhaar/view.png') {kmlload_field(),this.src='img/remove.png' } else {this.src='https://bhuvan-app3.nrsc.gov.in/aadhaar/img/view.png',remove_kml1();addindia();}" style="cursor:pointer" /></a> 
+
+</button>
+
+
+
+	<div id="phone_number" ></div>
+
+	<br>
+	
+
+</div>
+</div>
+</div>
+
+
+
+
+<p id="t824" class="heading"> <img id='expandt824' src='https://bhuvan-app3.nrsc.gov.in/aadhaar/usrtask/app_specific/img/sliderInc.png'  style='margin-top:8px' valign="center" align='left'>&nbsp;<b> Search by Aadhaar Center</b></p>	
+<div class="content" style=' background: -webkit-linear-gradient(180deg, #D8D8D8, #E6E6E6);background: -o-linear-gradient(180deg, #D8D8D8, #E6E6E6); background: linear-gradient(180deg, #D8D8D8, #E6E6E6);color: #00000; '>
+
+ <div id="custom-search-input">
+                            <div class="input-group"  style='width:300px;'>
+                                <input type="text"  autocomplete="off" class="search-query form-control" placeholder="Aadhaar Center Name" onkeyup="showResult2(this.value)" name='searchvac' id='searchvac'/>
+                                <span class="input-group-btn" value="Go" onClick="showResult3();">
+                                   <button class="btn btn-info"  type="button">
+                                        <span   class=" fa fa-search"></span>
+                                    </button>
+                                </span>
+                            </div>
+                        </div>
+						<br>
+		<div class="row" id="search-by-name-print-buttons" style="display:none;">
+			<div class="col-3 col-md-3">
+				<button class="btn btn-success" onclick="pdfExcel('searchByName','pdf')" type="button">PDF</button>
+			</div>
+			<div class="col-4 col-md-4">
+				<button class="btn btn-success" onclick="pdfExcel('searchByName','pdf')" type="button">EXCEL</button>
+			</div>
+		</div>
+								<a href="#"  style="text-decoration: none;"		 onMouseOver="this.style.color='#000000'" >
+<div id="vacsearchdiv"  align="center"></div></a>
+<a href="#" style="text-decoration: none;"		 onMouseOver="this.style.color='#000000'" >
+<div id="vacsearchdiv2"  align="center"></div></a>
+
+</div>
+						
+
+
+
+
+						
+
+
+
+<br>
+	<div id="fcount_aadhar" style="display:none;"><br/></div>
+	
+
+
+
+<div id = "legend_vaccine" align="center">
+	<img id='legend_vac' src='https://bhuvan-app3.nrsc.gov.in/aadhaar/img/uidai_new.png'  style='margin-top:2px' align="center" align='left'>
+</div>
+<div id = "disclaimertext" style='color:darkblue; text-align:justify; padding:10px'>
+	<span class='s10' style='color:darkblue; text-align:justify;'>Data Disclaimer: Authenticity and validation of the location is in progress. BHUVAN portal and ISRO is not responsible for its authenticity. The database is meant for visualization and indicative purpose only and cannot be used for any legal purpose.</span>
+	
+</div>
+
+
+
+
+<!--<b>Pincode</b>&nbsp;&nbsp;<input size="6" maxlength="6" type="textbox" style='height: 30px; width:75px;'value="" id="searchpin" name="searchpin"/> <input type="button" value="Go" style='height: 30px;padding-bottom:30px' onclick="pincode()" />-->
+
+
+
+</li>
+
+
+
+<!--
+<li>
+	<!--		<div class='hidden-xs'>
+									
+									<div class="mobileDrop1"  style="display: none;">
+								
+							<font size='3' color='white'>	&nbsp;&nbsp;&nbsp;&nbsp;Post office Details&nbsp;&nbsp;&nbsp;</font> <span><i class="fa fa-caret-down linkIcon">				
+								</i></span> 
+								
+  <div class="alert fade in" style='width:330px;' >
+    <a href="#" class="close" onclick="$('.mobileDrop1').css('display','none');" aria-label="close">&times;</a>
+   <ul id='photodiv'  style='padding-right: 30px;background:white;'></ul>
+  </div>
+
+
+					
+						</div>
+						</div>
+
+</li>-->
+	<!--<div id='lp' class='lp' style='overflow:auto;height:auto;width:auto'> </div>-->
+	<div class='hidden-xl hidden-lg'>
+	<!--<li data-toggle="collapse" data-target=".nav-collapse">
+		<a href="#" title="Search near by POI locations" onClick="loadproximity('#proximityframe','usrtask/Proximity/proximity.php','Proximity Analayis', 'auto', 'auto')">Proximity</a></li>
+		 <!-- <li data-toggle="collapse" data-target=".nav-collapse">
+		<a href="#" title="Find directions from Source to Destination" onClick="loadnavigation('#navigationframe','usrtask/Navigation/navigation.php','Get Directions', 'auto', 'auto')">Get Directions</a></li>-->
+		
+		<div class='hidden-md hidden-sm'>
+		 <li data-toggle="collapse" data-target=".nav-collapse">
+		<a href="#" title="Find directions from Source to Destination" onClick="$('.mobileDrop1').css('display', 'block');">Get Directions</a></li></div>
+			<div class='hidden-md hidden-sm'>
+		 <li data-toggle="collapse" data-target=".nav-collapse">
+		<a href="#" title="Find directions from Source to Destination" onClick="$('.mobileDrop2').css('display', 'block'); click_p.activate();">Proximity</a></li></div>
+		
+			
+		</div>
+
+</div>	
+
+		<div class='hidden-xs  hidden-lg hidden-xl'>
+		<li data-toggle="collapse" data-target=".nav-collapse">
+		<a href="#" title="Search near by POI locations" onClick="loadproximity('#proximityframe','https://bhuvan-app3.nrsc.gov.in/aadhaar/usrtask/Proximity_rwd/proximity.php','Proximity Analayis', 'auto', 'auto')">Proximity</a></li>
+		</div>
+	<div class='hidden-xs  hidden-lg hidden-xl'>
+		<li data-toggle="collapse" data-target=".nav-collapse">
+		<a href="#" title="Find directions from Source to Destination" onClick="loadnavigation('#navigationframe','https://bhuvan-app3.nrsc.gov.in/aadhaar/usrtask/Navigation_rwd/navigation.php','Get Directions', 'auto', 'auto')">Get Directions</a></li>
+		</div>
+		
+		
+</div><!--lp1-->
+</ul>
+					</nav>
+				</div> </li></ul></div>
+				</div> </li></ul>
+							
+			</td>
+			</tr>
+			</table>
+	
+		</div> <!--mapdiv-->	
+				</div> 
+		</div>
+		
+		<!-- <div id="statusfooter" class="olControlStatusBar">
+		<div id='progressdiv' style="float:left;padding-left:5px"><b>Bhuvan</b></div>	<div id="mouse-position" style="Float:right;padding-right:5px"></div></div>
+		<div class='d-lg-block d-xl-block d-md-block d-xs-none  d-sm-none'> -->
+			
+			<div class='hidden-sm hidden-xs'>
+
+			<div id="footer" class="olControlStatusBar" >
+			<table width="99.5%" height='28px' style="">
+				<tr width="250px">
+				 <td><b><a href='https://bhuvan.nrsc.gov.in/forum' style='color:black' target='_blank'>&nbsp;&nbsp;Discussion Forum</a></b>
+				 <!--&nbsp;|<b>&nbsp;<a href='#' style='color:black' title='Email this Map link'onclick='sendMail()'>Send Mail</a>&nbsp;</b></td> -->
+				<td width="250px" height="10px" style=" text-align:right;" valign="top">
+					<b><a href="#" onclick="load_video('#contactus','https://bhuvan-app3.nrsc.gov.in/aadhaar/contactus.php','Contact Us','350','430')" style='color:black' style="cursor:pointer">Contact us</a></b> | <b>
+				<a href="#" style='color:black' onclick="load_video('#contactus','https://bhuvan-app3.nrsc.gov.in/aadhaar/disclaimer.php','Disclaimer','350','430')" style="cursor:pointer">Disclaimer</a></b>
+				</td>
+				</tr>
+			</table>
+			</div>	
+		</div>
+		
+		
+	
+		</div> <!--main-->			
+		<!--<div id="poidiv" style="display: none;"></div>-->
+		<div id="wms1" title="WMS Manager" align="left" style="display: none;"> </div>
+		<div id="wmslayerframe" style="display: none;"></div>
+		<div id="citiesframe" style="display: none;"></div>
+		<div id="addcontent" style="display: none;" ></div>
+			<div id="legenddiv" title='Legend' style="display: none;"></div>
+			<div id="hzm_info" style="display: none;" ></div>
+		<div id="live"></div>
+		<div id="live2"></div>
+		
+		
+				<!-- The Modal -->
+<div id="myModal" class="modal">
+
+  <!-- Modal content -->
+  
+  <!-- Modal content -->
+  <div class="modal-content">
+  <span class="close">&times;</span>
+  <div id="covidstatsM">
+  <center><div class="modal-heading"><p style='color:green;font-size:20px;padding:0px;'><b>Vaccine Availability</b></p></div></center>
+<div class="vacCategory" id="vacCategory" style="margin: 5px;">
+    <div class="row">
+	<div class="container-fluid">
+   <div class="btn-group" data-toggle="buttons">
+			<label class="btn btn-default button_category" id="btn_category" style="max-width:none !important;padding:4px 6px">
+			<input type="checkbox" onChange="filterJSON()" name="Age18+" id="Age18" value="Age18+">Age 18+</label>
+			<label class="btn btn-default button_category" id="btn_category" style="max-width:none !important ;padding:4px 6px">
+            <input type="checkbox" onChange="filterJSON()" name="Age45+" id="Age45" value="Age45+">Age 45+</label>
+			<label class="btn btn-default button_category" id="btn_category" style="max-width:none !important;padding:4px 6px">
+			<input type="checkbox" onChange="filterJSON()" name="Dose1" id="Dose1" value="Dose1">Dose 1</label>
+			<label class="btn btn-default button_category" id="btn_category" style="max-width:none !important ;padding:4px 6px">
+            <input type="checkbox" onChange="filterJSON()" name="Dose2" id="Dose2" value="Dose2">Dose 2</label>
+			<label class="btn btn-default button_category" id="btn_category" style="max-width:none !important;padding:4px 6px">
+            <input type="checkbox" onChange="filterJSON()"  name="Covishield" id="Covishield" value="Covishield">Covishield</label>
+			<label class="btn btn-default button_category" id="btn_category" style="max-width:none !important;padding:4px 6px">
+            <input type="checkbox" onChange="filterJSON()" name="Covaxin" id="Covaxin" value="Covaxin">Covaxin</label>
+            <label class="btn btn-default button_category" id="btn_category" style="max-width:none !important;padding:4px 6px">
+            <input type="checkbox" onChange="filterJSON()" name="Sputnik" id="Sputnik" value="Sputnik">Sputnik V</label>
+			<label class="btn btn-default button_category" id="btn_category" style="max-width:none !important;padding:4px 6px">
+            <input type="checkbox" onChange="filterJSON()" name="Free" id="Free" value="Free">Free</label>
+			<label class="btn btn-default button_category" id="btn_category"  style="max-width:none !important;padding:4px 6px">
+            <input type="checkbox" onChange="filterJSON()" name="Paid" id="Paid" value="Paid">Paid</label>
+            <label class="btn btn-default button_category" id="btn_category"  style="max-width:none !important;padding:4px 6px">
+            <input type="checkbox" onChange="filterJSON()" name="ShowAvailable" id="ShowAvailable" value="ShowAvailable">Show Only Available</label>
+                 </div>
+				</div>
+				</div>
+				</div>  
+  </div> 
+  
+  <style>
+ 
+  
+.btn-group-vertical>.btn:hover, .btn-group>.btn:hover{	
+	background-color: transparent;
+	 color: #000;
+}
+.btn-group-vertical>.btn.active, .btn-group>.btn.active{	
+	background-color: #0976ce;
+	 color: #fff;
+	 outline:none !important;
+}
+.btn-default:focus{	
+	background-color: blue !important;
+	 color: #fff;
+	 outline:none !important;
+	 border:none !important;
+}
+.btn-default{
+	outline:none !important
+
+}
+.center {
+  margin: auto;
+  width: 50% !important;
+   padding: 10px;
+}
+.btn-group .btn{
+	margin:6px;
+	text-align: center;
+}
+.btn:focus {
+  outline: none;
+  box-shadow: none;
+}
+.button_category .btn {
+	padding:4px 6px !important;
+	font-size:10px !important;
+}
+@media screen and (max-width: 900px) and (min-width: 300px) {
+	 .Container{
+		
+            overflow-x: auto;           
+   		
+        }
+          
+        .Content{
+                       
+            text-align: center;
+        }
+          
+        .Flipped, .Flipped .Content{
+            transform: rotateX(180deg);
+        }
+.btn-group{
+display: inline !important;
+justify-content: center;
+}
+.btn-group .btn{
+	margin:3px;
+	text-align: center;
+	font-size:12px;
+}
+}
+.btn-group{
+display: flex;
+justify-content: center;
+}
+  </style>
+  
+  <div id="pinInfo">
+		
+	
+	</div>
+	
+	<!--<div class="disclaimer-content"><br>&nbsp;&nbsp;&nbsp;&nbsp;To know more: <a href="https://www.cowin.gov.in/" target="_blank"><b style='color:blue'>https://www.cowin.gov.in/</b></a></div><br>-->
+  </div>
+  </div>
+ 
+</div>
+		
+		<div id="shape" title="Create shape file" align="left" style="display: none;"></div>	
+		<div id="wea_video" title="Cloud Motion" align="left" style="display: none;"></div>	
+		<div id="ns" title="Near By Station" align="left" style="display: none;"></div>
+		<div id="search" title="Search Results" align="left"  style="display: none;">		
+				<div id="navigationframe" style="display: none;"></div>
+		<div id="proximityframe" style="display: none;"></div>		
+			<span >
+			<i ><b>Select a location</b></i>
+			<i> We couldn't find exact match for your search. Did you mean <br></i>  
+			</span>
+			<div id="livesearch"></div>
+		</div>
+
+		<div id="link" title="Paste HTML to embed in website" align="left"  style="display: none;">
+			<span class="des"></span>
+		</div>	
+	<div id="temporaldiv" style='display:none;padding:5px;border:#456789 2px solid;background-color:#D2DBEC;width:220px;max-height:500px;;min-height:60px; overflow:auto;position:absolute;right:15px;bottom:280px;Z-index:30000'></div>	
+		<div id="loadingpanel" class='olControlLoadingPanel'></div>		
+</body> 
+
+<div id="toolframe"  style="display: none;">
+			<iframe id="startPageFrame" src="#"  width="300px" height="450px"  ></iframe> 
+		
+<!-- Start --THEMAIC MAPPING-Census 2011 integration on 01/12/2015-->		
+	
+	<div id="contactus" style="display:none"></div>	
+ <div id="photodiv"  title="Aadhaar Center Details" ></div>
+<div id="statsdiv" ></div></li>
+		<div id="LogoutFrame" style="display: none;" ></div>
+		<div id="LogoutFrame1" style="display: none;" ></div>
+		<div id="LoginFrame" style="display: none;" ></div>
+		<div id="LoginFrame1" style="display: none;" ></div>
+<script type="text/javascript">
+
+// $('#myModal1').modal('show');
+	jQuery(document).ready(function() 
+	{
+		jQuery(".content").hide();
+		jQuery("#t821").next(".content").slideToggle(500); 		
+		$("#expandt821").attr("src", "https://bhuvan-app3.nrsc.gov.in/aadhaar/usrtask/app_specific/img/sliderDec.png");
+		
+		jQuery(".heading").click(function()
+		{
+			//$(".content").slideUp(1);
+			//jQuery(this).next(".content").slideToggle(500);
+			jQuery(this).next(".content").toggle("slow");
+			if(document.getElementById('expand'+this.id).getAttribute('src')=='https://bhuvan-app3.nrsc.gov.in/aadhaar/usrtask/app_specific/img/sliderDec.png')
+				$("#expand"+this.id).attr("src", "https://bhuvan-app3.nrsc.gov.in/aadhaar/usrtask/app_specific/img/sliderInc.png");
+			else
+				$("#expand"+this.id).attr("src", "https://bhuvan-app3.nrsc.gov.in/aadhaar/usrtask/app_specific/img/sliderDec.png");
+		});
+		$( "#radio" ).buttonset();
+	});
+	</script>
+<!-- End --THEMAIC MAPPING-Census 2011 integration on 01/12/2015-->			
+
+<script src="https://bhuvan-app3.nrsc.gov.in/aadhaar/lib/jquery.js"></script>
+<script src="https://bhuvan-app3.nrsc.gov.in/aadhaar/lib/jquery-ui.min.js"></script>
+
+<script src="https://bhuvan-app3.nrsc.gov.in/aadhaar/lib/OpenLayers.js"></script> 
+<script src="https://bhuvan-app3.nrsc.gov.in/aadhaar/lib/added.js"></script>
+
+<script src="https://bhuvan-app3.nrsc.gov.in/aadhaar/usrtask/app_specific/app_specific.js"></script>
+<script src="https://bhuvan-app3.nrsc.gov.in/aadhaar/lib/generic_uncomp.js"></script>
+<script src="https://bhuvan-app3.nrsc.gov.in/aadhaar/lib/ytmenu.js"></script>
+<script type="text/javascript" src="https://bhuvan-app3.nrsc.gov.in/aadhaar/jscolor/jscolor.js"></script>
+
+<script type="text/javascript">
+var pagetitle='Department of Aayush';
+  var sourceurl='';  
+
+	jQuery(document).ready(function() {
+		$( "#radio" ).buttonset();
+		
+	});
+	
+	
+	
+</script>
+<script>
+
+function changeState(state)
+{
+	// state change function here...
+}
+
+function changeDistrict()
+{  
+	// 
+}
+
+
+function i2()
+{
+	var t1=window.innerHeight-145;
+	var t11=window.innerWidth;
+	var t12=Math.sqrt(t1*t1+t11*t11)/2;
+	var t2=t1-10;
+
+	if(t12<=610)
+	{
+		document.getElementById("mapdiv").style.height =t1+145+"px";
+		document.getElementById("map").style.height = t1+145+"px";
+	}
+	else
+	{
+		document.getElementById("mapdiv").style.height = t1+18+"px";
+		document.getElementById("map").style.height = t1+18+"px";
+	}
+}
+	
+$('.modal-content').resizable({
+    //alsoResize: ".modal-dialog",
+    minHeight: 300,
+    minWidth: 300
+});
+
+
+    // Get the modal
+var modal = document.getElementById("myModal");
+
+// Get the button that opens the modal
+var btn = document.getElementById("myBtn");
+
+// Get the <span> element that closes the modal
+var span = document.getElementsByClassName("close")[0];
+
+// // When the user clicks the button, open the modal 
+// btn.onclick = function() {
+  // modal.style.display = "none";
+// }
+
+// When the user clicks on <span> (x), close the modal
+span.onclick = function() {
+  modal.style.display = "none";
+}
+
+// When the user clicks anywhere outside of the modal, close it
+window.onclick = function(event) {
+  if (event.target == modal) {
+    modal.style.display = "none";
+  }
+}
+
+// document.addEventListener("DOMContentLoaded", function(event){
+	// modal.style.display = "block";
+// });
+
+function openCity(evt, cityName) {
+  var i, tabcontent, tablinks;
+  tabcontent = document.getElementsByClassName("tabcontent");
+  for (i = 0; i < tabcontent.length; i++) {
+    tabcontent[i].style.display = "none";
+  }
+  tablinks = document.getElementsByClassName("tablinks");
+  for (i = 0; i < tablinks.length; i++) {
+    tablinks[i].className = tablinks[i].className.replace(" active", "");
+  }
+  document.getElementById(cityName).style.display = "block";
+  evt.currentTarget.className += " active";
+}
+
+
+
+</script>
+
+<!-- Mirrored from bhuvan-app3.nrsc.gov.in/aadhaar/ by HTTrack Website Copier/3.x [XR&CO'2014], Mon, 09 Feb 2026 23:37:12 GMT -->
+</html>

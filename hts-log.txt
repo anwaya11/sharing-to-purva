@@ -1,0 +1,153 @@
+HTTrack3.49-2+htsswf+htsjava launched on Tue, 10 Feb 2026 04:57:43 at https://uidai.gov.in/en/ https://uidai.gov.in/en/my-aadhaar/update-aadhaar.html +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar +*.gif +*.jpg +*.jpeg +*.png +*.tif +*.bmp +*.zip +*.tar +*.tgz +*.gz +*.rar +*.z +*.exe +*.mov +*.mpg +*.mpeg +*.avi +*.asf +*.mp3 +*.mp2 +*.rm +*.wav +*.vob +*.qt +*.vid +*.ac3 +*.wma +*.wmv
+(winhttrack -qYr2%e1C2%Ps2u1%s%uN0%I0p7DaK0m50000,0H0%kf2A250000%c10#L1000000%f#f -F "Mozilla/4.5 (compatible; HTTrack 3.0x; Windows 98)" -%F "<!-- Mirrored from %s%s by HTTrack Website Copier/3.x [XR&CO'2014], %s -->" -%l "en, *" -Y https://uidai.gov.in/en/ https://uidai.gov.in/en/my-aadhaar/update-aadhaar.html -O1 "C:\My Web Sites\last try" +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar +*.gif +*.jpg +*.jpeg +*.png +*.tif +*.bmp +*.zip +*.tar +*.tgz +*.gz +*.rar +*.z +*.exe +*.mov +*.mpg +*.mpeg +*.avi +*.asf +*.mp3 +*.mp2 +*.rm +*.wav +*.vob +*.qt +*.vid +*.ac3 +*.wma +*.wmv )
+
+Information, Warnings and Errors reported for this mirror:
+note:	the hts-log.txt file, and hts-cache folder, may contain sensitive information,
+	such as username/password authentication for websites mirrored in this project
+	do not share these files/folders if you want these information to remain private
+
+04:57:43	Warning: 	* security warning: maximum number of connections per second limited to 5.000000 to avoid server overload
+05:04:50	Warning: 	Retry after error -5 (error:00000005:lib(0):func(0):DH lib) at link https://myaadhaar.uidai.gov.in/grievance-feedback (from https://uidai.gov.in/en/)
+05:05:09	Error: 	"Connect Error" (-4) after 2 retries at link https://appointments.uidai.gov.in/robots.txt (from https://uidai.gov.in/en/)
+05:05:09	Warning: 	Retry after error -4 (Connect Error) at link https://appointments.uidai.gov.in/easearch.aspx (from https://uidai.gov.in/en/)
+05:05:29	Warning: 	Found for https://bhuvan.nrsc.gov.in/aadhaar/
+05:05:29	Warning: 	File has moved from https://bhuvan.nrsc.gov.in/aadhaar/ to https://bhuvan-app3.nrsc.gov.in/aadhaar/
+05:05:29	Warning: 	Retry after error -5 (error:00000005:lib(0):func(0):DH lib) at link https://myaadhaar.uidai.gov.in/genericGenerateOrRetriveVID/en (from https://uidai.gov.in/en/)
+05:05:39	Error: 	"Unable to get server's address: unknown error" (-5) after 2 retries at link careers.nisg.org/robots.txt (from https://uidai.gov.in/en/)
+05:05:39	Warning: 	Retry after error -5 (Unable to get server's address: No such host is known. ) at link careers.nisg.org/jobs/?group=AADHAAR (from https://uidai.gov.in/en/)
+05:05:58	Warning: 	Note: due to https://aadhaar.vikaspedia.in remote robots.txt rules, links beginning with these path will be forbidden: /cgi-bin/, /clearcache/, /manageroles/, /managepages/, /managefolder/, /moderatecomments/, /moderatefeedback/, /moderateusers/, /modifydashboard/, /mycontributions/, /reported/, /updatecarousel/, /viewcontributors/, /viewprofile/, /notification/, /uploadbulkusers/, /externallink/, /rewards/, /pagenotfound/, /*?lgn=undefined (see in the options to disable this)
+05:06:40	Warning: 	Retry after error -4 (Interrupted transfer) at link https://twitter.com/UIDAI?ref_src=twsrc%5Etfw (from https://uidai.gov.in/en/)
+05:06:41	Warning: 	Retry after error -4 (Interrupted transfer) at link https://www.facebook.com/AadhaarOfficial/ (from https://uidai.gov.in/en/)
+05:06:41	Warning: 	Retry after error -4 (Interrupted transfer) at link https://twitter.com/UIDAI (from https://uidai.gov.in/en/)
+05:06:57	Error: 	"Forbidden" (403) at link https://www.india.gov.in/ (from https://uidai.gov.in/en/)
+05:06:57	Warning: 	Moved Permanently for www.digitalindia.gov.in/robots.txt
+05:06:57	Warning: 	File has moved from www.digitalindia.gov.in/robots.txt to https://www.digitalindia.gov.in:443/robots.txt
+05:06:57	Warning: 	Moved Permanently for www.digitalindia.gov.in/
+05:06:57	Warning: 	File has moved from www.digitalindia.gov.in/ to https://www.digitalindia.gov.in:443/
+05:07:00	Warning: 	Link https://jigsaw.w3.org/css-validator/validator?uri=https%3A%2F%2Fuidai.gov.in%2F&profile=css3svg&usermedium=all&warning=1&vextwarning= not scanned (follow robots meta tag)
+05:07:01	Warning: 	Retry after error -5 (error:00000005:lib(0):func(0):DH lib) at link https://uidai.gov.in/as/my-aadhaar-as/update-your-aadhaar-as.html (from https://uidai.gov.in/en/my-aadhaar/update-aadhaar.html)
+05:07:01	Warning: 	Retry after error 500 (Internal Server Error) at link https://uidai.gov.in/bn/my-aadhaar-bn/update-your-aadhaar-bn.html (from https://uidai.gov.in/en/my-aadhaar/update-aadhaar.html)
+05:07:11	Warning: 	Note: due to https://schema.org remote robots.txt rules, links beginning with these path will be forbidden: /docs/search_results.html (see in the options to disable this)
+05:07:12	Error: 	Unable to save file C:/My Web Sites/last try/myaadhaar.uidai.gov.in/grievance-feedback: Permission denied
+05:07:12	Warning: 	Retry after error -4 (Connect Error) at link https://appointments.uidai.gov.in/easearch.aspx (from https://uidai.gov.in/en/)
+05:07:12	Warning: 	Retry after error -5 (Unable to get server's address: unknown error) at link careers.nisg.org/jobs/?group=AADHAAR (from https://uidai.gov.in/en/)
+05:07:12	Warning: 	Retry after error -4 (Interrupted transfer) at link https://twitter.com/UIDAI?ref_src=twsrc%5Etfw (from https://uidai.gov.in/en/)
+05:07:12	Warning: 	Retry after error -4 (Interrupted transfer) at link https://www.facebook.com/AadhaarOfficial/ (from https://uidai.gov.in/en/)
+05:07:12	Warning: 	Retry after error -4 (Interrupted transfer) at link https://twitter.com/UIDAI (from https://uidai.gov.in/en/)
+05:07:31	Warning: 	Retry after error 500 () at link https://uidai.gov.in/bn/my-aadhaar-bn/update-your-aadhaar-bn.html (from https://uidai.gov.in/en/my-aadhaar/update-aadhaar.html)
+05:07:31	Error: 	"Connect Error" (-4) after 2 retries at link https://appointments.uidai.gov.in/easearch.aspx (from https://uidai.gov.in/en/)
+05:07:31	Error: 	"Unable to get server's address: unknown error" (-5) after 2 retries at link careers.nisg.org/jobs/?group=AADHAAR (from https://uidai.gov.in/en/)
+05:07:31	Error: 	"Interrupted transfer" (-4) after 2 retries at link https://twitter.com/UIDAI?ref_src=twsrc%5Etfw (from https://uidai.gov.in/en/)
+05:07:31	Error: 	"Interrupted transfer" (-4) after 2 retries at link https://www.facebook.com/AadhaarOfficial/ (from https://uidai.gov.in/en/)
+05:07:31	Error: 	"Interrupted transfer" (-4) after 2 retries at link https://twitter.com/UIDAI (from https://uidai.gov.in/en/)
+05:07:31	Error: 	"" (500) after 2 retries at link https://uidai.gov.in/bn/my-aadhaar-bn/update-your-aadhaar-bn.html (from https://uidai.gov.in/en/my-aadhaar/update-aadhaar.html)
+05:07:31	Warning: 	HTML file (814 bytes) retransferred due to lack of cache: https://uidai.gov.in/en/component/search/?id=1767&Itemid=2376&format=opensearch
+05:07:31	Warning: 	Big file cancelled according to user's preferences: https://uidai.gov.in/templates/tjbase/js/custom1.js
+05:07:31	Error: 	"File too big" (-7) at link https://uidai.gov.in/templates/tjbase/js/custom1.js (from https://uidai.gov.in/en/)
+05:07:33	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): https://www.googletagmanager.com/gtag/js?id=G-F6VH0Q2DXM
+05:09:01	Warning: 	Big file cancelled according to user's preferences: https://uidai.gov.in/templates/tjbase/js/custom.js
+05:09:01	Error: 	"File too big" (-7) at link https://uidai.gov.in/templates/tjbase/js/custom.js (from https://uidai.gov.in/en/)
+05:09:02	Warning: 	HTML file (116410 bytes) retransferred due to lack of cache: https://uidai.gov.in/en/help.html
+05:09:39	Warning: 	Big file cancelled according to user's preferences: https://uidai.gov.in/images/Amended_Citizen_Charter_July_2023.pdf
+05:09:39	Error: 	"File too big" (-7) at link https://uidai.gov.in/images/Amended_Citizen_Charter_July_2023.pdf (from https://uidai.gov.in/en/)
+05:09:39	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): https://aadhaarmitra.uidai.gov.in/load/chat
+05:09:40	Warning: 	Big file cancelled according to user's preferences: https://uidai.gov.in/images/Aadhaar_Enrolment__and__Update__-__English.pdf
+05:09:40	Error: 	"File too big" (-7) at link https://uidai.gov.in/images/Aadhaar_Enrolment__and__Update__-__English.pdf (from https://uidai.gov.in/en/)
+05:09:41	Warning: 	File seems complete (same size), but there was a cache read error (4294967295): https://translation-plugin.bhashini.co.in/website_translation_utility.js
+05:09:41	Warning: 	Big file cancelled according to user's preferences: https://uidai.gov.in/images/Circular_dated_28042017.pdf
+05:09:41	Error: 	"File too big" (-7) at link https://uidai.gov.in/images/Circular_dated_28042017.pdf (from https://uidai.gov.in/en/)
+05:09:41	Warning: 	HTML file (802 bytes) retransferred due to lack of cache: https://uidai.gov.in/en/component/search/?Itemid=2387&format=opensearch
+05:09:41	Warning: 	Big file cancelled according to user's preferences: https://uidai.gov.in/images/New_eAadhaar1.pdf
+05:09:41	Error: 	"File too big" (-7) at link https://uidai.gov.in/images/New_eAadhaar1.pdf (from https://uidai.gov.in/en/)
+05:09:42	Warning: 	Big file cancelled according to user's preferences: https://uidai.gov.in/images/LR_Aadhaar_Handbook_2026.pdf
+05:09:42	Error: 	"File too big" (-7) at link https://uidai.gov.in/images/LR_Aadhaar_Handbook_2026.pdf (from https://uidai.gov.in/en/)
+05:09:42	Warning: 	Big file cancelled according to user's preferences: https://uidai.gov.in/images/commdoc/List_of_Supporting_Document_for_Aadhaar_Enrolment_and_Update.pdf
+05:09:42	Error: 	"File too big" (-7) at link https://uidai.gov.in/images/commdoc/List_of_Supporting_Document_for_Aadhaar_Enrolment_and_Update.pdf (from https://uidai.gov.in/en/)
+05:09:42	Warning: 	Retry after error -5 (error:00000005:lib(0):func(0):DH lib) at link https://uidai.gov.in/images//FORM_9__Application_by_Aadhaar_Number_Holder_for_omission_cancellation_of_Aadhaar_Number_on_attaining_the_Age_of_18_Years.pdf (from https://uidai.gov.in/en/)
+05:09:43	Warning: 	Big file cancelled according to user's preferences: https://uidai.gov.in/images/AadhaarSaturationReport.pdf
+05:09:43	Error: 	"File too big" (-7) at link https://uidai.gov.in/images/AadhaarSaturationReport.pdf (from https://uidai.gov.in/en/)
+05:09:43	Warning: 	Big file cancelled according to user's preferences: https://uidai.gov.in/images/Corr_SOP_EnU.pdf
+05:09:43	Error: 	"File too big" (-7) at link https://uidai.gov.in/images/Corr_SOP_EnU.pdf (from https://uidai.gov.in/en/)
+05:09:43	Warning: 	Big file cancelled according to user's preferences: https://uidai.gov.in/images/Aadhaar_Usage-Dos_and_Donts_180324.pdf
+05:09:43	Error: 	"File too big" (-7) at link https://uidai.gov.in/images/Aadhaar_Usage-Dos_and_Donts_180324.pdf (from https://uidai.gov.in/en/)
+05:09:43	Warning: 	Big file cancelled according to user's preferences: https://uidai.gov.in/images/banner/Aadhaar_App_Website_Banner.jpeg
+05:09:43	Error: 	"File too big" (-7) at link https://uidai.gov.in/images/banner/Aadhaar_App_Website_Banner.jpeg (from https://uidai.gov.in/en/)
+05:09:43	Warning: 	Big file cancelled according to user's preferences: https://uidai.gov.in/images/banner/OVSEBannerImage.jpg
+05:09:43	Error: 	"File too big" (-7) at link https://uidai.gov.in/images/banner/OVSEBannerImage.jpg (from https://uidai.gov.in/en/)
+05:09:43	Warning: 	Big file cancelled according to user's preferences: https://uidai.gov.in/images/banner/SDK-s-01-01.jpg
+05:09:43	Error: 	"File too big" (-7) at link https://uidai.gov.in/images/banner/SDK-s-01-01.jpg (from https://uidai.gov.in/en/)
+05:09:43	Warning: 	Big file cancelled according to user's preferences: https://uidai.gov.in/images/banner/UIDAI_Website_Banners_Nov_2025-02.jpg
+05:09:43	Error: 	"File too big" (-7) at link https://uidai.gov.in/images/banner/UIDAI_Website_Banners_Nov_2025-02.jpg (from https://uidai.gov.in/en/)
+05:09:44	Warning: 	Big file cancelled according to user's preferences: https://uidai.gov.in/images/Public_Notice_RO_chandigarh.pdf
+05:09:44	Error: 	"File too big" (-7) at link https://uidai.gov.in/images/Public_Notice_RO_chandigarh.pdf (from https://uidai.gov.in/en/)
+05:09:44	Warning: 	Big file cancelled according to user's preferences: https://uidai.gov.in/images/OM-Waiver_of_charges_for_MBU-I_of_children_aged_7_to_15_years_-_reg.pdf
+05:09:44	Error: 	"File too big" (-7) at link https://uidai.gov.in/images/OM-Waiver_of_charges_for_MBU-I_of_children_aged_7_to_15_years_-_reg.pdf (from https://uidai.gov.in/en/)
+05:09:44	Warning: 	HTML file (133667 bytes) retransferred due to lack of cache: https://uidai.gov.in/en/media-resources/media/aadhaar-in-prints.html
+05:10:09	Warning: 	Big file cancelled according to user's preferences: https://uidai.gov.in/images/UIDAI_Launches_Aadhaar-Mascot_Udai.pdf
+05:10:09	Error: 	"File too big" (-7) at link https://uidai.gov.in/images/UIDAI_Launches_Aadhaar-Mascot_Udai.pdf (from https://uidai.gov.in/en/)
+05:10:09	Warning: 	Big file cancelled according to user's preferences: https://uidai.gov.in/images/Media_Coverage_231_crore_Aadhaar_authentication_transactions_in_November.pdf
+05:10:09	Error: 	"File too big" (-7) at link https://uidai.gov.in/images/Media_Coverage_231_crore_Aadhaar_authentication_transactions_in_November.pdf (from https://uidai.gov.in/en/)
+05:10:09	Warning: 	Big file cancelled according to user's preferences: https://uidai.gov.in/images/Media_Coverage_deactivation-of-2Cr-Aaadhaar-of-deceased-persons.pdf
+05:10:09	Error: 	"File too big" (-7) at link https://uidai.gov.in/images/Media_Coverage_deactivation-of-2Cr-Aaadhaar-of-deceased-persons.pdf (from https://uidai.gov.in/en/)
+05:10:09	Warning: 	Big file cancelled according to user's preferences: https://uidai.gov.in/images/Media_Coverage-Offline_Verification_Ecosystem_using_Aadhaar_App.pdf
+05:10:09	Error: 	"File too big" (-7) at link https://uidai.gov.in/images/Media_Coverage-Offline_Verification_Ecosystem_using_Aadhaar_App.pdf (from https://uidai.gov.in/en/)
+05:10:09	Warning: 	Big file cancelled according to user's preferences: https://uidai.gov.in/images/Media_Coverage_MBU_.pdf
+05:10:09	Error: 	"File too big" (-7) at link https://uidai.gov.in/images/Media_Coverage_MBU_.pdf (from https://uidai.gov.in/en/)
+05:10:09	Warning: 	HTML file (1092946 bytes) retransferred due to lack of cache: https://www.youtube.com/watch?v=SIUOMdkd9D4
+05:10:10	Warning: 	Retry after error -4 (Interrupted transfer) at link https://www.youtube.com/watch?v=SIUOMdkd9D4 (from https://uidai.gov.in/en/)
+05:10:10	Warning: 	HTML file (1079389 bytes) retransferred due to lack of cache: https://www.youtube.com/watch?v=h6sy8h42DKI
+05:10:10	Warning: 	HTML file (1092946 bytes) retransferred due to lack of cache: https://www.youtube.com/watch?v=SIUOMdkd9D4
+05:10:11	Warning: 	Retry after error -4 (Interrupted transfer) at link https://www.youtube.com/watch?v=h6sy8h42DKI (from https://uidai.gov.in/en/)
+05:10:11	Warning: 	HTML file (1088950 bytes) retransferred due to lack of cache: https://www.youtube.com/watch?v=oMw5XFqVSNs
+05:10:11	Warning: 	HTML file (1079389 bytes) retransferred due to lack of cache: https://www.youtube.com/watch?v=h6sy8h42DKI
+05:10:12	Warning: 	Retry after error -4 (Interrupted transfer) at link https://www.youtube.com/watch?v=oMw5XFqVSNs (from https://uidai.gov.in/en/)
+05:10:12	Warning: 	HTML file (1086470 bytes) retransferred due to lack of cache: https://www.youtube.com/watch?v=s-w0o9gMr9c
+05:10:12	Warning: 	HTML file (1088950 bytes) retransferred due to lack of cache: https://www.youtube.com/watch?v=oMw5XFqVSNs
+05:10:13	Warning: 	Retry after error -4 (Interrupted transfer) at link https://www.youtube.com/watch?v=s-w0o9gMr9c (from https://uidai.gov.in/en/)
+05:10:13	Warning: 	HTML file (1086470 bytes) retransferred due to lack of cache: https://www.youtube.com/watch?v=s-w0o9gMr9c
+05:10:13	Warning: 	Big file cancelled according to user's preferences: https://uidai.gov.in/images/Over_25_Crore_Aadhaar_Numbers_of_Deceased_Persons_Deactivated_to_Prevent_Identity_Fraud.pdf
+05:10:13	Error: 	"File too big" (-7) at link https://uidai.gov.in/images/Over_25_Crore_Aadhaar_Numbers_of_Deceased_Persons_Deactivated_to_Prevent_Identity_Fraud.pdf (from https://uidai.gov.in/en/)
+05:10:13	Warning: 	Big file cancelled according to user's preferences: https://uidai.gov.in/images/New_Aadhaar_App_Dedicated_to_the_Nation.pdf
+05:10:13	Error: 	"File too big" (-7) at link https://uidai.gov.in/images/New_Aadhaar_App_Dedicated_to_the_Nation.pdf (from https://uidai.gov.in/en/)
+05:10:13	Warning: 	Big file cancelled according to user's preferences: https://uidai.gov.in/images/UIDAI_launches_Aadhaar_Mascot_Udai_.pdf
+05:10:13	Error: 	"File too big" (-7) at link https://uidai.gov.in/images/UIDAI_launches_Aadhaar_Mascot_Udai_.pdf (from https://uidai.gov.in/en/)
+05:10:13	Warning: 	Big file cancelled according to user's preferences: https://uidai.gov.in/images/UIDAI_Announces_Winners_of_Biometrics_SDK_Benchmarking_Challenge_2025.pdf
+05:10:13	Error: 	"File too big" (-7) at link https://uidai.gov.in/images/UIDAI_Announces_Winners_of_Biometrics_SDK_Benchmarking_Challenge_2025.pdf (from https://uidai.gov.in/en/)
+05:10:14	Warning: 	Big file cancelled according to user's preferences: https://uidai.gov.in/images/UIDAI_records_231_crore_Aadhaar_authentication_transactions_in_November_2025.pdf
+05:10:14	Error: 	"File too big" (-7) at link https://uidai.gov.in/images/UIDAI_records_231_crore_Aadhaar_authentication_transactions_in_November_2025.pdf (from https://uidai.gov.in/en/)
+05:10:14	Warning: 	Big file cancelled according to user's preferences: https://uidai.gov.in/images/Advisory_to_GOI_Secy.pdf
+05:10:14	Error: 	"File too big" (-7) at link https://uidai.gov.in/images/Advisory_to_GOI_Secy.pdf (from https://uidai.gov.in/en/)
+05:10:14	Warning: 	Big file cancelled according to user's preferences: https://uidai.gov.in/images/uidai_om_on_e_aadhaar_validity.pdf
+05:10:14	Error: 	"File too big" (-7) at link https://uidai.gov.in/images/uidai_om_on_e_aadhaar_validity.pdf (from https://uidai.gov.in/en/)
+05:10:14	Warning: 	Big file cancelled according to user's preferences: https://uidai.gov.in/images/offlineverification.png
+05:10:14	Error: 	"File too big" (-7) at link https://uidai.gov.in/images/offlineverification.png (from https://uidai.gov.in/en/)
+05:10:14	Warning: 	Retry after error -5 (error:00000005:lib(0):func(0):DH lib) at link https://uidai.gov.in/images/social-icons/Facebook1.png (from https://uidai.gov.in/en/)
+05:10:14	Warning: 	HTML file (1096138 bytes) retransferred due to lack of cache: https://www.youtube.com/user/AadhaarUID
+05:10:16	Warning: 	Retry after error -4 (Interrupted transfer) at link https://www.youtube.com/user/AadhaarUID (from https://uidai.gov.in/en/)
+05:10:16	Warning: 	HTML file (1096138 bytes) retransferred due to lack of cache: https://www.youtube.com/user/AadhaarUID
+05:10:17	Warning: 	HTML file (105058 bytes) retransferred due to lack of cache: https://uidai.gov.in/en/website-policy.html
+05:10:19	Warning: 	Big file cancelled according to user's preferences: https://uidai.gov.in/images/GIGW_Website_Certificate_Oct_2023.pdf
+05:10:19	Error: 	"File too big" (-7) at link https://uidai.gov.in/images/GIGW_Website_Certificate_Oct_2023.pdf (from https://uidai.gov.in/en/)
+05:10:20	Warning: 	HTML file (196225 bytes) retransferred due to lack of cache: https://uidai.gov.in/hi/my-aadhaar-hi/update-your-aadhaar-hi.html
+05:10:49	Warning: 	Big file cancelled according to user's preferences: https://uidai.gov.in/images/akr_policy_on_pricing_30082016.pdf
+05:10:49	Error: 	"File too big" (-7) at link https://uidai.gov.in/images/akr_policy_on_pricing_30082016.pdf (from https://uidai.gov.in/en/my-aadhaar/update-aadhaar.html)
+05:10:49	Warning: 	Big file cancelled according to user's preferences: https://uidai.gov.in/images//FORM_9__Application_by_Aadhaar_Number_Holder_for_omission_cancellation_of_Aadhaar_Number_on_attaining_the_Age_of_18_Years.pdf
+05:10:49	Error: 	"File too big" (-7) at link https://uidai.gov.in/images//FORM_9__Application_by_Aadhaar_Number_Holder_for_omission_cancellation_of_Aadhaar_Number_on_attaining_the_Age_of_18_Years.pdf (from https://uidai.gov.in/en/)
+05:10:49	Warning: 	Retry after error -4 (Interrupted transfer) at link https://www.youtube.com/watch?v=SIUOMdkd9D4 (from https://uidai.gov.in/en/)
+05:10:49	Warning: 	HTML file (1092946 bytes) retransferred due to lack of cache: https://www.youtube.com/watch?v=SIUOMdkd9D4
+05:10:49	Warning: 	Retry after error -4 (Interrupted transfer) at link https://www.youtube.com/watch?v=h6sy8h42DKI (from https://uidai.gov.in/en/)
+05:10:49	Warning: 	HTML file (1079389 bytes) retransferred due to lack of cache: https://www.youtube.com/watch?v=h6sy8h42DKI
+05:10:49	Warning: 	Retry after error -4 (Interrupted transfer) at link https://www.youtube.com/watch?v=oMw5XFqVSNs (from https://uidai.gov.in/en/)
+05:10:49	Warning: 	HTML file (1088950 bytes) retransferred due to lack of cache: https://www.youtube.com/watch?v=oMw5XFqVSNs
+05:10:49	Warning: 	Retry after error -4 (Interrupted transfer) at link https://www.youtube.com/watch?v=s-w0o9gMr9c (from https://uidai.gov.in/en/)
+05:10:49	Warning: 	HTML file (1086470 bytes) retransferred due to lack of cache: https://www.youtube.com/watch?v=s-w0o9gMr9c
+05:12:31	Warning: 	Retry after error -4 (Interrupted transfer) at link https://www.youtube.com/user/AadhaarUID (from https://uidai.gov.in/en/)
+05:12:31	Warning: 	HTML file (1096138 bytes) retransferred due to lack of cache: https://www.youtube.com/user/AadhaarUID
+05:12:31	Error: 	"Interrupted transfer" (-4) after 2 retries at link https://www.youtube.com/watch?v=SIUOMdkd9D4 (from https://uidai.gov.in/en/)
+05:12:31	Error: 	"Interrupted transfer" (-4) after 2 retries at link https://www.youtube.com/watch?v=h6sy8h42DKI (from https://uidai.gov.in/en/)
+05:12:32	Error: 	"Interrupted transfer" (-4) after 2 retries at link https://www.youtube.com/watch?v=oMw5XFqVSNs (from https://uidai.gov.in/en/)
+05:12:32	Error: 	"Interrupted transfer" (-4) after 2 retries at link https://www.youtube.com/watch?v=s-w0o9gMr9c (from https://uidai.gov.in/en/)
+05:12:33	Error: 	"Interrupted transfer" (-4) after 2 retries at link https://www.youtube.com/user/AadhaarUID (from https://uidai.gov.in/en/)
+
+HTTrack Website Copier/3.49-2 mirror complete in 14 minutes 50 seconds : 290 links scanned, 210 files written (28097208 bytes overall) [23704576 bytes received at 26634 bytes/sec], 26342490 bytes transferred using HTTP compression in 153 files, ratio 19%, 1.5 requests per connection
+(48 errors, 94 warnings, 0 messages)
